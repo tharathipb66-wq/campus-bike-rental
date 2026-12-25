@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f7f5">
+  <title>เข้าสู่ระบบ — ปั่นดี</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@300;400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="auth-page">
+  <main class="auth-layout">
+    <section class="auth-visual">
+      <a class="brand auth-brand" href="index.php">
+        <span class="brand-mark"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="10" cy="27" r="6.5"/><circle cx="30" cy="27" r="6.5"/><path d="m10 27 7-13h6l7 13M14 20h12m-9-6h-4m7 0h4"/></svg></span>
+        <span><strong>ปั่นดี</strong><small>CAMPUS BIKE SYSTEM</small></span>
+      </a>
+      <div class="auth-visual-copy">
+        <span class="visual-kicker"><i></i> CAMPUS MOBILITY</span>
+        <h1>ทุกจุดหมาย<br>ใกล้ขึ้นด้วย<br><em>การปั่น</em></h1>
+        <p>เดินทางในมหาวิทยาลัยได้สะดวกขึ้น<br>เริ่มต้นการเดินทางของคุณได้ที่นี่</p>
+        <div class="auth-visual-note"><span>⌖</span><div><strong>รับจักรยานที่สถานีใกล้คุณ</strong><small>คืนจักรยานได้ทุกสถานีในมหาวิทยาลัย</small></div></div>
+      </div>
+      <div class="auth-decoration" aria-hidden="true">BIKE<br>SHARE</div>
+      <div class="auth-visual-footer">เดินทางอย่างอิสระ · เป็นมิตรกับสิ่งแวดล้อม</div>
+    </section>
+    <section class="auth-form-side">
+      <div class="auth-form-wrap">
+        <div class="auth-mobile-brand"><span class="brand-mark"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="10" cy="27" r="6.5"/><circle cx="30" cy="27" r="6.5"/><path d="m10 27 7-13h6l7 13M14 20h12m-9-6h-4m7 0h4"/></svg></span><strong>ปั่นดี</strong></div>
+        <div class="auth-heading"><p class="eyebrow">WELCOME TO PANDEE</p><h2 id="auth-title">ยินดีต้อนรับกลับมา</h2><p id="auth-subtitle">เข้าสู่ระบบเพื่อจองจักรยานและดูรายการเช่าของคุณ</p></div>
+        <div class="auth-tabs" role="tablist" aria-label="ประเภทการใช้งาน"><button class="auth-tab active" type="button" role="tab" aria-selected="true" aria-controls="login-form" data-auth-mode="login">เข้าสู่ระบบ</button><button class="auth-tab" type="button" role="tab" aria-selected="false" aria-controls="register-form" data-auth-mode="register">สมัครสมาชิก</button></div>
+        <p class="auth-role-note">ลูกค้าสมัครบัญชีได้จากแท็บ <strong>สมัครสมาชิก</strong> · บัญชีผู้ดูแลสร้างแยกโดยผู้ดูแลระบบ</p>
+        <form id="login-form" class="auth-form">
+          <label for="login-email">อีเมล</label><input id="login-email" name="email" type="email" autocomplete="username" placeholder="name@university.ac.th" required>
+          <label for="login-password">รหัสผ่าน</label><input id="login-password" name="password" type="password" autocomplete="current-password" placeholder="กรอกรหัสผ่าน" required>
+          <button class="button button-primary auth-submit" type="submit">เข้าสู่ระบบ <span>→</span></button>
+        </form>
+        <form id="register-form" class="auth-form" hidden>
+          <label for="register-name">ชื่อ-นามสกุล</label><input id="register-name" name="name" autocomplete="name" placeholder="ชื่อและนามสกุล" required>
+          <label for="register-phone">เบอร์โทรศัพท์</label><input id="register-phone" name="phone" type="tel" autocomplete="tel" placeholder="08x-xxx-xxxx" required>
+          <label for="register-email">อีเมล</label><input id="register-email" name="email" type="email" autocomplete="email" placeholder="name@university.ac.th" required>
+          <label for="register-password">รหัสผ่าน <small>อย่างน้อย 10 ตัวอักษร</small></label><input id="register-password" name="password" type="password" autocomplete="new-password" minlength="10" placeholder="ตั้งรหัสผ่านที่คาดเดายาก" required>
+          <button class="button button-primary auth-submit" type="submit">สร้างบัญชี <span>→</span></button>
+        </form>
+        <p class="auth-message" id="auth-message" role="status" aria-live="polite"></p>
+        <div class="auth-footnote"><span>🔒</span> รหัสผ่านจัดเก็บด้วยการแฮชอย่างปลอดภัย</div>
+      </div>
+      <footer class="auth-copyright">© 2026 ปั่นดี · ระบบจักรยานภายในมหาวิทยาลัย</footer>
+    </section>
+  </main>
+  <script src="auth.js"></script>
+</body>
+</html>

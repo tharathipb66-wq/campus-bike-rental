@@ -1,0 +1,6 @@
+DirectoryIndex index.php index.html
+Options -Indexes
+
+<FilesMatch "^(config\.php|schema\.sql|create_admin\.php)$">
+  Require all denied
+</FilesMatch>
