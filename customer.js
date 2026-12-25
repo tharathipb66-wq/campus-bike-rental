@@ -211,8 +211,9 @@
   window.setInterval(renderCountdowns, 1000);
   (async () => {
     try {
-      const [csrf, identity] = await Promise.all([api("csrf"), api("me")]);
+      const csrf = await api("csrf");
       app.csrfToken = csrf.csrfToken;
+      const identity = await api("me");
       app.user = identity.user;
       byId("customer-name").textContent = identity.user.customer.name;
       byId("customer-avatar").textContent = identity.user.customer.name.slice(0, 1);

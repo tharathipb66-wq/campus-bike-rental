@@ -70,6 +70,6 @@
   request("csrf").then((result) => {
     csrfToken = result.csrfToken;
     submitButtons.forEach((button) => { button.disabled = false; });
+    return request("me").then(() => window.location.replace("index.php")).catch(() => {});
   }).catch(() => showMessage("เชื่อมต่อเซิร์ฟเวอร์ไม่ได้ กรุณาเปิดเว็บผ่าน Apache และตรวจสอบการตั้งค่าฐานข้อมูล", true));
-  request("me").then(() => window.location.replace("index.php")).catch(() => {});
 })();
